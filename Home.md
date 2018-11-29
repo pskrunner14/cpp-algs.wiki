@@ -19,22 +19,22 @@ cd cpp-algs/
 ### Algorithms Library
 
 * Sorting
-    * [Bubble Sort](https://github.com/pskrunner14/cpp-algs/cpp_algs/algorithms/sorting/bubble_sort.hpp)
-    * [Selection Sort](https://github.com/pskrunner14/cpp-algs/cpp_algs/algorithms/sorting/selection_sort.hpp)
-    * [Insertion Sort](https://github.com/pskrunner14/cpp-algs/cpp_algs/algorithms/sorting/insertion_sort.hpp)
-    * [Shell Sort](https://github.com/pskrunner14/cpp-algs/cpp_algs/algorithms/sorting/shell_sort.hpp)
-    * [Merge Sort](https://github.com/pskrunner14/cpp-algs/cpp_algs/algorithms/sorting/merge_sort.hpp)
-    * [Quick Sort](https://github.com/pskrunner14/cpp-algs/cpp_algs/algorithms/sorting/quick_sort.hpp)
-    * [Heap Sort](https://github.com/pskrunner14/cpp-algs/cpp_algs/algorithms/sorting/heap_sort.hpp)
+    * [Bubble Sort](https://github.com/pskrunner14/cpp-algs/wiki#bubble-sort)
+    * [Selection Sort](https://github.com/pskrunner14/cpp-algs/wiki#selection-sort)
+    * [Insertion Sort](https://github.com/pskrunner14/cpp-algs/wiki#insertion-sort)
+    * [Shell Sort](https://github.com/pskrunner14/cpp-algs/wiki#shell-sort)
+    * [Merge Sort](https://github.com/pskrunner14/cpp-algs/wiki#merge-sort)
+    * [Quick Sort](https://github.com/pskrunner14/cpp-algs/wiki#quick-sort)
+    * [Heap Sort](https://github.com/pskrunner14/cpp-algs/wiki#heap-sort)
 
 * Searching
-    * [Linear Search](https://github.com/pskrunner14/cpp-algs/cpp_algs/algorithms/searching/linear_search.hpp)
-    * [Binary Search](https://github.com/pskrunner14/cpp-algs/cpp_algs/algorithms/searching/binary_search.hpp)
-    * [Ternary Search](https://github.com/pskrunner14/cpp-algs/cpp_algs/algorithms/searching/ternary_search.hpp)
+    * [Linear Search](https://github.com/pskrunner14/cpp-algs/wiki#linear-search)
+    * [Binary Search](https://github.com/pskrunner14/cpp-algs/wiki#binary-search)
+    * [Ternary Search](https://github.com/pskrunner14/cpp-algs/wiki#ternary-search)
 
 * Miscellaneous
-    * [Matrix Multiplication](https://github.com/pskrunner14/cpp-algs/cpp_algs/algorithms/misc/matrix_mul.hpp)
-    * [Matrix Chain Multiplication](https://github.com/pskrunner14/cpp-algs/cpp_algs/algorithms/misc/chain_matrix_mul.hpp)
+    * [Matrix Multiplication](https://github.com/pskrunner14/cpp-algs/wiki#matrix-multiplication)
+    * [Matrix Chain Multiplication](https://github.com/pskrunner14/cpp-algs/wiki#matrix-chain-multiplication)
 
 ### Data Structures Library
 

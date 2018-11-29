@@ -57,3 +57,33 @@ cd cpp-algs/
 
 * Miscellaneous
     * [Hashmap](https://github.com/pskrunner14/cpp-algs/cpp_algs/data_structures/hashmap.hpp)
+
+## Documentation
+
+### Basic Usage
+
+```
+#include <iostream>
+using namespace std;
+
+// simply include a single header file
+#include "cpp_algs.hpp"
+
+int main() {
+    int size = 6;
+    int *array = new int[6]{1, 6, 0, 7, 3, 9};
+
+    // 'al' namespace for algorithms
+    al::bubbleSort<int>(array, size);
+
+    // 'ds' namespace for data structures
+    ds::Trie t;
+    t.insertWord("hello");
+}
+```
+
+#### Bubble Sort
+
+```
+al::bubbleSort<int>(array, size);
+```

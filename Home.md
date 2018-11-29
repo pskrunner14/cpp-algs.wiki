@@ -81,9 +81,3 @@ int main() {
     t.insertWord("hello");
 }
 ```
-
-#### Bubble Sort
-
-```
-al::bubbleSort<int>(array, size);
-```

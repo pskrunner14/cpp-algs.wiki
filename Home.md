@@ -58,7 +58,6 @@ cd cpp-algs/
     * [Stack](https://github.com/pskrunner14/cpp-algs/wiki#stack)
     * [Queue](https://github.com/pskrunner14/cpp-algs/wiki#queue)
     * [Deque](https://github.com/pskrunner14/cpp-algs/wiki#deque)
-    * [Vector](https://github.com/pskrunner14/cpp-algs/wiki#vector)
 
 * Linked List
     * [Singly Linked List](https://github.com/pskrunner14/cpp-algs/wiki#singly-linked-list)

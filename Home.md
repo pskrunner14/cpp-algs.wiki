@@ -4,8 +4,6 @@
 
 These are C++ implementations of various algorithms and data structures optimized and modularized for peak performance and extensibility. This project includes support for C++11 std and can currently only be built on Linux.
 
-**[See Wiki for more details](https://github.com/pskrunner14/cpp-algs/wiki)**
-
 ## Getting Started
 
 You need to have any recent C++ compiler with C++11 support installed on your system along with a few pre-requisites:

@@ -55,47 +55,45 @@ cd cpp-algs/
 ### Data Structures Library
 
 * Basic
-    * [Stack](https://github.com/pskrunner14/cpp-algs/cpp_algs/data_structures/stack.hpp)
-    * [Queue](https://github.com/pskrunner14/cpp-algs/cpp_algs/data_structures/queue.hpp)
-    * [Deque](https://github.com/pskrunner14/cpp-algs/cpp_algs/data_structures/deque.hpp)
-    * [Vector](https://github.com/pskrunner14/cpp-algs/cpp_algs/data_structures/vector.hpp)
+    * [Stack](https://github.com/pskrunner14/cpp-algs/wiki#stack)
+    * [Queue](https://github.com/pskrunner14/cpp-algs/wiki#queue)
+    * [Deque](https://github.com/pskrunner14/cpp-algs/wiki#deque)
+    * [Vector](https://github.com/pskrunner14/cpp-algs/wiki#vector)
 
 * Linked List
-    * [Singly Linked List](https://github.com/pskrunner14/cpp-algs/cpp_algs/data_structures/singly_linked_list.hpp)
-    * [Doubly Linked List](https://github.com/pskrunner14/cpp-algs/cpp_algs/data_structures/doubly_linked_list.hpp)
-    * [Circular Singly Linked List](https://github.com/pskrunner14/cpp-algs/cpp_algs/data_structures/circular_singly_linked_list.hpp)
+    * [Singly Linked List](https://github.com/pskrunner14/cpp-algs/wiki#singly-linked-list)
+    * [Doubly Linked List](https://github.com/pskrunner14/cpp-algs/wiki#doubly-linked-list)
+    * [Circular Singly Linked List](https://github.com/pskrunner14/cpp-algs/wiki#circular-singly-linked-list)
     * [Circular Doubly Linked List](https://github.com/pskrunner14/cpp-algs/cpp_algs/data_structures/circular_doubly_linked_list.hpp)
 
 * Tree
-    * [Tree](https://github.com/pskrunner14/cpp-algs/cpp_algs/data_structures/tree.hpp)
-    * [Binary Search Tree](https://github.com/pskrunner14/cpp-algs/cpp_algs/data_structures/binary_search_tree.hpp)
-    * [Trie](https://github.com/pskrunner14/cpp-algs/cpp_algs/data_structures/trie.hpp)
+    * [Tree](https://github.com/pskrunner14/cpp-algs/wiki#tree)
+    * [Binary Search Tree](https://github.com/pskrunner14/cpp-algs/wiki#binary-search-tree)
+    * [Trie](https://github.com/pskrunner14/cpp-algs/wiki#trie)
 
 * Miscellaneous
-    * [Hashmap](https://github.com/pskrunner14/cpp-algs/cpp_algs/data_structures/hashmap.hpp)
+    * [Hashmap](https://github.com/pskrunner14/cpp-algs/wiki#hashmap)
 
 ## Documentation
 
 ### Basic Usage
 
 ```
-#include <iostream>
-using namespace std;
-
 // simply include a single header file
-#include "cpp_algs.hpp"
+#include <cpp_algs.hpp>
 
-int main() {
-    int size = 6;
-    int *array = new int[6]{1, 6, 0, 7, 3, 9};
+// ...
 
-    // 'al' namespace for algorithms
-    al::bubbleSort<int>(array, size);
+// al namespace for algorithms
+std::vector<int> v = {541, 12, 56, 62, 1234, 656547, 123, 1}
+al::quickSort<int>(v);
 
-    // 'ds' namespace for data structures
-    ds::Trie t;
-    t.insertWord("hello");
-}
+// ...
+
+// ds namespace for data structures
+ds::Trie t;
+t.insertWord("hello");
+t.insertWord("world");
 ```
 
 ## References

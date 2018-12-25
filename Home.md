@@ -61,7 +61,8 @@ cd cpp-algs/
     * [Singly Linked List](https://github.com/pskrunner14/cpp-algs/wiki#singly-linked-list)
     * [Doubly Linked List](https://github.com/pskrunner14/cpp-algs/wiki#doubly-linked-list)
     * [Circular Singly Linked List](https://github.com/pskrunner14/cpp-algs/wiki#circular-singly-linked-list)
-    * [Circular Doubly Linked List](https://github.com/pskrunner14/cpp-algs/cpp_algs/data_structures/circular_doubly_linked_list.hpp)
+    * [Circular Doubly Linked List](https://github.com/pskrunner14/cpp-algs/wiki#circular-doubly-linked-list)
+	* [Skip List](https://github.com/pskrunner14/cpp-algs/wiki#skip-list)
 
 * Tree
     * [Tree](https://github.com/pskrunner14/cpp-algs/wiki#tree)
